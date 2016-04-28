@@ -58,4 +58,5 @@ In polarity(sample$essay0) :
 [1] "Finished Step 6 / 7 - polarity"
 [1] "Finished Step 7 / 7 - adding locations and writing sample"
 [1] "done preprocessing data!"
+$
 ````
